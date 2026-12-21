@@ -2,7 +2,7 @@
 name = "lab02_teclado"
 version = "0.1.0"
 edition = "2024"
-authors = ["Camilo Carneiro Silva <camilocarneirosilva@edu.br>"]
+authors = ["Camilo Carneiro Silva"]
 description = "Lab 02 - Teclado - Saida Digital"
 categories = ["embedded", "no-std"]
 
