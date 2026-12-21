@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "lcd_redpill_unifei",
+    "app",
+]
+resolver = "2"

@@ -1,0 +1,15 @@
+[package]
+name = "lcd_redpill_unifei" 
+version = "0.1.0"
+authors = ["Camilo Carneiro Silva <camilocarneirosilva@gmail.com>"]
+edition = "2024"
+description = "Driver para display LCD HD44780 em modo 4 bits para ARM Cortex-M."
+license = "Apache-2.0"
+#repository = "https://github.com"
+readme = "README.md"
+keywords = ["lcd", "redpill", "embedded-hal", "stm32", "no_std"]
+categories = ["embedded", "hardware-support"]
+
+[dependencies]
+embedded-hal = "1.0.0"
+cortex-m = "0.7.7"
