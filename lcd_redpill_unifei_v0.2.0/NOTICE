@@ -1,0 +1,24 @@
+Driver LCD HD44780 para ARM Cortex-M (Crate: lcd_redpill_unifei)
+
+Copyright (C) 2026 Camilo Carneiro Silva
+
+-------------------------------------------------------------------------------
+CRÉDITOS E AUTORIA DA BIBLIOTECA ORIGINAL EM C:
+-------------------------------------------------------------------------------
+Esta Crate em Rust é um port direto da biblioteca original desenvolvida em C pelo:
+Prof. Dr. Rodrigo Maximiano Antunes de Almeida
+Docente da Universidade Federal de Itajubá (UNIFEI) - Campus Itajubá.
+
+-------------------------------------------------------------------------------
+CONTEXTO DE PESQUISA:
+-------------------------------------------------------------------------------
+Esta Crate é parte integrante da pesquisa de Mestrado conduzida por Camilo Carneiro
+Silva no âmbito do Programa de Pós-Graduação em Ciência e Tecnologia da Computação
+(POSCOMP) da Universidade Federal de Itajubá (UNIFEI) - Campus Itajubá.
+
+-------------------------------------------------------------------------------
+LICENÇA:
+-------------------------------------------------------------------------------
+Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo
+sob os termos da Licença Pública Geral GNU (GPL), versão 3 ou posterior,
+conforme publicada pela Free Software Foundation.
