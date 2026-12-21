@@ -1,0 +1,15 @@
+[package]
+name = "lab02_teclado_contadorM_estado"
+version = "0.1.0"
+edition = "2024"
+authors = ["Camilo Carneiro Silva"]
+description = "Lab 02 - Teclado - Saida Digital"
+categories = ["embedded", "no-std"]
+
+[dependencies]
+cortex-m-rt = "0.7.7"
+panic-halt = "1.0.0"
+
+[dependencies.stm32f1xx-hal]
+version = "0.11.0"
+features = ["stm32f103", "medium"]
