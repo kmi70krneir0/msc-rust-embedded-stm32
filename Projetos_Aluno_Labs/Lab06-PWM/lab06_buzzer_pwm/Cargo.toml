@@ -1,0 +1,40 @@
+
+# =================================================================================================
+# Arquivo de Manifesto do Cargo (Cargo.toml)
+# Este arquivo define as configurações essenciais do seu projeto Rust, como:
+# Metadados do pacote: nome, versão, autores, edição do Rust...
+# Dependências externas e suas versões.
+# Configurações específicas de compilação e perfis de build.
+# Recursos adicionais como workspace, testes e exemplos.
+# =================================================================================================
+
+# ========================== Informações do pacote ================================================
+[package]
+name = "lab06_buzzer_pwm"
+version = "0.1.0"
+edition = "2024"
+authors = ["Camilo Carneiro Silva <camilocarneirosilva@gmail.com>"]
+description = "Lab Buzzer - PWM "
+categories = ["embedded", "no-std"]
+
+# ========================== Dependências =========================================================
+[dependencies]
+lcd-redpill-unifei = "0.1.0"
+
+# Crate com suporte a Cortex-M (periféricos, registradores, interrupções...)
+cortex-m = "0.7.7"
+
+# Runtime para Cortex-M: configura vetor de interrupções, ponto de entrada...
+cortex-m-rt = "0.7.5"
+
+# Trata panic simplesmente travando a MCU (comente se for usar RTT) 
+panic-halt = "1.0.0"
+heapless = "0.8.0"
+
+# HAL específico para a família STM32F1xx
+[dependencies.stm32f1xx-hal]
+version = "0.11.0"
+features = ["stm32f103", "medium"]
+
+
+

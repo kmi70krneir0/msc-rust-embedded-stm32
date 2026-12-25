@@ -1,0 +1,47 @@
+# ======================================================================================
+# Arquivo de Configuração do Cargo (config.toml)
+# Este arquivo permite configurar o comportamento do Cargo, o sistema de gerenciamento
+# de pacotes e build do Rust.
+# Ele pode ser utilizado para definir configurações específicas para o projeto atual
+# ou para todos os projetos do usuário.
+# ======================================================================================
+
+# ================= Configurações específicas para o microcontrolador ==================
+# Esta seção diz ao Cargo que as configurações "setadas" abaixo valem somente quando
+# estamos compilando para o target thumbv7m-none-eabi.
+# Esse target corresponde a um Cortex-M3 (STM32F103), sem sistema operacional.
+[target.thumbv7m-none-eabi]
+
+# Runner: programa que será usado para enviar e rodar o firmware na placa.
+# Aqui usamos o probe-rs, que comunica via SWD/JTAG com o chip STM32F103C8 (Blue Pill).
+#runner = 'probe-rs run --chip STM32F103C8'
+
+# Rustflags: opções extras para o compilador/linker.
+rustflags = [
+  # Define qual arquivo de link script usar. Ele informa ao linker:
+  # - Onde está a memória flash e RAM
+  # - Como organizar seções de código e dados
+  "-C", "link-arg=-Tlink.x",
+
+  # Se você usar a crate defmt, poderia usar outro link script específico:
+  # "-C", "link-arg=-Tdefmt.x",
+]
+
+# ======================== Configuração geral de build ==================================
+[build]
+# Define o target (alvo) de compilação para o Cargo. Isso garante que o Rust
+# vai gerar código compatível com Cortex-M3 (thumbv7m) sem SO.
+target = "thumbv7m-none-eabi"
+
+# ======================== Variáveis de ambiente ========================================
+[env]
+# DEFMT_LOG: define o nível de logs que serão compilados no firmware.
+# Mensagens abaixo deste nível serão ignoradas para economizar memória.
+DEFMT_LOG = "info"
+# Níveis possíveis:
+#trace: Nível mais detalhado de log. Usado para depuração profunda.
+#debug: Informações detalhadas úteis durante o desenvolvimento.
+#info: Informações importantes sobre o funcionamento normal do sistema.
+#warn: Avisos sobre situações inesperadas, mas que não travam o programa.
+#error:  Erros graves que geralmente requerem atenção imediata.
+

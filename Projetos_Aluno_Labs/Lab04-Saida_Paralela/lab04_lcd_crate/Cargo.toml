@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "lab04_lcd_crate",
+    "app",
+]
+resolver = "2"
