@@ -28,9 +28,9 @@ Este repositório contém todo o material técnico, pedagógico e experimental d
 
 ## Visão Geral e Objeto de Pesquisa
 
-
+<p style="text-align: justify;">
 O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
-
+</p>
 
 ### 🔬 O Objeto Científico
 
