@@ -1,7 +1,7 @@
 <div align="center">
 
   <h1>Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom por meio das Notas da Linguagem</h1>
-  <h2>Desenvolvimento e Avaliação de um Curso de <br>🦀 Rust Embarcado</h2>
+  <h2>Desenvolvimento e Avaliação de um Curso de <br>🦀Rust Embarcado</h2>
   <p>
     Universidade Federal de Itajubá (UNIFEI)
   </p>
