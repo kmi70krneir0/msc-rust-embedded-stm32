@@ -2,7 +2,7 @@
 // Crate: lcd_redpill_unifei
 //
 // Este software é um port em Rust de uma biblioteca originalmente escrita em C desenvolvida pelo
-// Prof. Dr. Rodrigo Maximiano Antunes de Almeida (Docente na UNIFEI - Universidade Federal de Itajubá).
+// Prof. Rodrigo Maximiano Antunes de Almeida (Docente na UNIFEI - Universidade Federal de Itajubá).
 //
 // This program is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
