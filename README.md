@@ -86,7 +86,7 @@ msc-rust-embedded-stm32/
 
 Um dos artefatos técnicos de software mantidos neste repositório é a library crate [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
-* 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Dr. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
+* 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
 * 📦 **Arquitetura:** A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as *traits* genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
 * 🔄 **Uso nos Laboratórios:**
 
@@ -188,6 +188,6 @@ Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis par
 ## 👨‍💻 Autor e Orientador
 
 * 👨‍💻 **Autor:** Camilo Carneiro Silva ([`@kmi70krneir0`](https://github.com/kmi70krneir0)) - *Mestrando em Ciência da Computação (UNIFEI)*
-* 🎓 **Orientador:** Prof. Dr. Rodrigo Maximiano Antunes de Almeida - *Universidade Federal de Itajubá (UNIFEI)*
+* 🎓 **Orientador:** Prof. Rodrigo Maximiano Antunes de Almeida - *Universidade Federal de Itajubá (UNIFEI)*
 * 🏛️ **Instituição:** Universidade Federal de Itajubá - UNIFEI | Instituto de Matemática e Computação (IMC)
 
