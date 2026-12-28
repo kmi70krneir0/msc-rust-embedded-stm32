@@ -194,5 +194,5 @@ Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis par
 
 * 👨‍💻 **Autor:** Camilo Carneiro Silva ([`@kmi70krneir0`](https://github.com/kmi70krneir0)) - *Mestrando em Ciência da Computação (UNIFEI)*
 * 🎓 **Orientador:** Prof. Rodrigo Maximiano Antunes de Almeida - *Universidade Federal de Itajubá (UNIFEI)*
-* 🏛️ **Instituição:** Universidade Federal de Itajubá - UNIFEI | Instituto de Matemática e Computação (IMC)
+* 🏛️ **Instituição:** Universidade Federal de Itajubá - UNIFEI | Instituto de Engenharia de Sistemas e Tecnologia da Informação (IESTI)
 
