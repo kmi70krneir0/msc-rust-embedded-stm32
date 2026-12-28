@@ -10,7 +10,7 @@
 
 &#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
 
-&#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010"><img alt="TOUCAN" src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg"></a>
+&#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010"><img alt="TOUCAN" src="https://img.shields.io/badge/platform-TOUCAN-brightgreen.svg"></a>
 
 &#x20; <a href="https://ppg-ctc.unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
 
