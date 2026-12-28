@@ -1,4 +1,6 @@
-# 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
+<h1 align="center">
+  🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom
+</h1>
 
 
 
