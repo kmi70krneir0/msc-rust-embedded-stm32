@@ -6,13 +6,11 @@
 
 &#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
 
-&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
-
 &#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html"><img alt="STM32F103C8" src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg"></a>
 
-&#x20; <a href="https://www.st.com/"><img alt="STM32F103C8 + TOUCAN" src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg"></a>
+&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
 
-&#x20; 
+&#x20; <a href="https://www.st.com/"><img alt="STM32F103C8 + TOUCAN" src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg"></a>
 
 &#x20; <a href="https://ppg-ctc.unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
 
