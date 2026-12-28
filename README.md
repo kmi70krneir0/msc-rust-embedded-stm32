@@ -1,11 +1,12 @@
 <div align="center">
 
-  <h1>🦀 Rust Embarcado e Taxonomia de Bloom por meio das Notas da Linguagem</h1>
-
+  <h1>🦀 Rust Embarcado e Taxonomia de Bloom</h1>
+  <h1>
+    Dimensionamento da Complexidade Cognitiva por meio das Notas da Linguagem
+  </h1>
   <h3>
     Desenvolvimento e Avaliação de um Curso de Rust Embarcado
   </h3>
-
   <p>
     Universidade Federal de Itajubá (UNIFEI)
   </p>
@@ -13,7 +14,7 @@
 </div>
 
 
-<p align="justify">
+
 <p align="center">
 
 &#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
@@ -201,4 +202,4 @@ Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis par
 * 👨‍💻 **Autor:** Camilo Carneiro Silva ([`@kmi70krneir0`](https://github.com/kmi70krneir0)) - *Mestrando em Ciência da Computação (UNIFEI)*
 * 🎓 **Orientador:** Prof. Rodrigo Maximiano Antunes de Almeida - *Universidade Federal de Itajubá (UNIFEI)*
 * 🏛️ **Instituição:** Universidade Federal de Itajubá - UNIFEI | Instituto de Matemática e Computação (IMC)
-</p>
+
