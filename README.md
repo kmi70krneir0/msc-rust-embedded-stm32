@@ -157,7 +157,7 @@ Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` par
 
 
 ```bash
-cd laboratorios/lab01\_hello\_world
+cd laboratorios/lab01_hello_world
 
 # Conectar a placa via ST-Link V2 e executar
 cargo embed --release
