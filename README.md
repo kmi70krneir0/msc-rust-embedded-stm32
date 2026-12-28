@@ -2,7 +2,7 @@
 
 
 
-!\[Rust](https://img.shields.io/badge/language-Rust-orange.svg)
+\[!\[Rust](https://img.shields.io/badge/language-Rust-orange.svg)](https://www.rust-lang.org/)
 
 !\[Target](https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg)
 
