@@ -1,62 +1,62 @@
-# 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
+# \# 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
 
+# 
 
+# <p align="center">
 
-<p align="center">
+# &#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
 
-&#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
+# &#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html"><img alt="STM32F103C8" src="https://img.shields.io/badge/target-STM32F103C8-blue.svg"></a>
 
-&#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html"><img alt="STM32F103C8" src="https://img.shields.io/badge/target-STM32F103C8-blue.svg"></a>
+# &#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg?color=yellow"></a>
 
-&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg?color=yellow"></a>
+# &#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010"><img alt="TOUCAN" src="https://img.shields.io/badge/platform-TOUCAN-brightgreen.svg"></a>
 
-&#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010"><img alt="TOUCAN" src="https://img.shields.io/badge/platform-TOUCAN-brightgreen.svg"></a>
+# &#x20; <a href="https://ppg-ctc.unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
 
-&#x20; <a href="https://ppg-ctc.unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
+# </p>
 
-</p>
+# 
 
+# Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC) da Universidade Federal de Itajubá (UNIFEI).
 
+# 
 
-Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
+# Visão Geral e Objeto de Pesquisa
 
+# 
 
+# O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar saltos cognitivos bruscos. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
 
-## Visão Geral e Objeto de Pesquisa
+# 
 
+# \## 🔬 O Objeto Científico
 
+# 
 
-O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
+# A contribuição central deste trabalho consiste em propor, aplicar e auditar uma metodologia de engenharia instrucional desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da Taxonomia Revisada de Bloom (TRB) (Anderson et al., 2001).
 
+# O método associa:
 
+# A Taxonomia Revisada de Bloom (TRB): Mapeamento bidimensional dos objetivos de aprendizagem (Dimensão do Processo Cognitivo × Dimensão do Conhecimento).
 
-### 🔬 O Objeto Científico
+# Uma Heurística Multiplicativa de Pontuação: Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$
 
+# As "Notas da Linguagem": Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
 
+# 
 
-A contribuição central deste trabalho consiste em **propor, aplicar e auditar uma metodologia de engenharia instrucional** desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da **Taxonomia Revisada de Bloom (TRB)** (Anderson et al., 2001).
+# \## O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
 
-O método associa:
+# 
 
-1. **A Taxonomia Revisada de Bloom (TRB):** Mapeamento bidimensional dos objetivos de aprendizagem (Dimensão do Processo Cognitivo × Dimensão do Conhecimento).
-2. **Uma Heurística Multiplicativa de Pontuação:** Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$.
-3. **As "Notas da Linguagem":** Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
+# Para submeter a abordagem pedagógica a um teste de estresse máximo e de alta barreira técnica, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem Rust.
 
-### 
+# A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de ownership, borrowing, lifetimes, traits, generics e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust bare-metal, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
 
-### O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
+# 
 
-
-
-Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem **Rust**.
-
-A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de *ownership*, *borrowing*, *lifetimes*, *traits*, *generics* e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust *bare-metal*, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
-
-
-
-## 📂 Estrutura do Repositório
-
-
+# \## 📂 Estrutura do Repositório
 
 ```text
 msc-rust-embedded-stm32/
