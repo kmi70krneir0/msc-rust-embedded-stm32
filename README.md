@@ -1,4 +1,4 @@
-# 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
+\# 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
 
 
 
@@ -18,142 +18,197 @@
 
 
 
-Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
+Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC) da Universidade Federal de Itajubá (UNIFEI).
 
 
 
-## Visão Geral e Objeto de Pesquisa
+Visão Geral e Objeto de Pesquisa
 
 
 
-O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
+O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar saltos cognitivos bruscos. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
 
 
 
-### 🔬 O Objeto Científico
+\## 🔬 O Objeto Científico
 
 
 
-A contribuição central deste trabalho consiste em **propor, aplicar e auditar uma metodologia de engenharia instrucional** desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da **Taxonomia Revisada de Bloom (TRB)** (Anderson et al., 2001).
+A contribuição central deste trabalho consiste em propor, aplicar e auditar uma metodologia de engenharia instrucional desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da Taxonomia Revisada de Bloom (TRB) (Anderson et al., 2001).
 
 O método associa:
 
-1. **A Taxonomia Revisada de Bloom (TRB):** Mapeamento bidimensional dos objetivos de aprendizagem (Dimensão do Processo Cognitivo × Dimensão do Conhecimento).
-2. **Uma Heurística Multiplicativa de Pontuação:** Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$.
-3. **As "Notas da Linguagem":** Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
+A Taxonomia Revisada de Bloom (TRB): Mapeamento bidimensional dos objetivos de aprendizagem (Dimensão do Processo Cognitivo × Dimensão do Conhecimento).
 
-### 
+Uma Heurística Multiplicativa de Pontuação: Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$
 
-### O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
+As "Notas da Linguagem": Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
 
 
 
-Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem **Rust**.
-
-A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de *ownership*, *borrowing*, *lifetimes*, *traits*, *generics* e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust *bare-metal*, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
+\## O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
 
 
 
-## 📂 Estrutura do Repositório
+Para submeter a abordagem pedagógica a um teste de estresse máximo e de alta barreira técnica, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem Rust.
+
+A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de ownership, borrowing, lifetimes, traits, generics e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust bare-metal, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
+
+
+
+\## 📂 Estrutura do Repositório
 
 
 
 ```text
+
 msc-rust-embedded-stm32/
+
 ├── .cargo/                     # Configurações globais do Cargo (runner probe-rs)
+
 ├── doc/                        # Dissertação completa e artigo publicado
+
 │   ├── Dissertacao\\\_Mestrado\\\_UNIFEI.pdf
+
 │   └── artigo-ensino-rust-embarcados.pdf
+
 ├── guias/                      # Guias práticos dos 8 laboratórios e Guia Rápido
+
 │   ├── Guia\\\_Rust.pdf           # Guia Rápido de Rust para suporte sintático
+
 │   └── Lab01.pdf ... Lab08.pdf # Roteiros instrucionais com "Notas da Linguagem"
+
 ├── laboratorios/               # Projetos Rust das soluções de referência (Workspace)
+
 │   ├── lab01\\\_hello\\\_world/      # Setup, Toolchain, RTT e Blink em PC13/PA0
+
 │   ├── lab02\\\_teclado/          # Entradas digitais, Pull-up, Debounce e FSM (enum/match)
+
 │   ├── lab03\\\_timer/            # SysTick, TIM2, Delay estático e Modularização (mod/pub)
+
 │   ├── lab04\\\_lcd\\\_crate/        # Barramento paralelo, JTAG/AFIO, Cargo Workspaces e LCD
+
 │   ├── lab05\\\_pot\\\_adc/          # ADC 12-bits, Formatação sem Heap (heapless) e Generics
+
 │   ├── lab06\\\_buzzer\\\_pwm/       # PWM em TIM3, Mapeamento físico, Closures e Fugit
+
 │   ├── lab07\\\_serial/           # USART1, Split de periférico e Polling Não-Bloqueante (Result)
+
 │   └── lab08\\\_rtic/             # Concorrência reativa, RTIC, Tarefas e Seção Crítica ICPP (.lock())
+
 ├── crates/                     # Crates desenvolvidas para a pesquisa
+
 │   └── lcd-redpill-unifei/     # Driver do Display LCD HD44780 em modo 4 bits (embedded-hal)
+
 ├── pesquisas/                  # Questionários de coleta de dados e respostas anônimas
+
 │   ├── Formulario\\\_Pesquisa.pdf # Instrumento de coleta de dados (Anexo A)
+
 │   └── anotacoes\\\_campo.txt     # Registros de campo e diário do instrutor
+
 ├── Embed.toml                  # Configuração de gravação e RTT via cargo-embed
+
 ├── memory.x                    # Script de alocação de memória (Flash 64K, RAM 20K)
+
 └── README.md                   # Documentação principal do repositório
 
-
-## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
-
-
-
-Um dos artefatos técnicos de software mantidos neste repositório é a \_library crate\_ [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
-
-* 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Dr. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
-* 📦 **Arquitetura:** A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as *traits* genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
-* 🔄 **Uso nos Laboratórios:**
-
-  * No **Lab 04 (Parte 2)**, a biblioteca é integrada via *Cargo Workspace* local (`path = "../lcd-redpill-unifei"`).
-  * Do **Lab 05 ao Lab 08**, ela passa a ser importada diretamente do repositório oficial de pacotes (`lcd-redpill-unifei = "0.1.0"` / `v0.2.0`).
+```
 
 
 
-## 📊 Matriz Didática dos 8 Laboratórios e Auditoria da TRB
+\## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
 
 
 
-A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os componentes da **Plataforma TOUCAN**, o avanço nas abstrações de **Rust**, e a auditoria teórica do efeito atenuante das **"Notas da Linguagem"**:
-
-|Lab|Tema Principal|Periféricos TOUCAN|Constructos \& Crates Rust|Pico Original|Pico Atenuado (\*)|Recurso Atenuante|
-|:-:|-|-|-|:-:|:-:|-|
-|**01** 🦀|Setup \& Saída Digital|LED Onboard (PC13) e LED D1 (PA0)|`#!\\\[no\\\_std]`, `entry`, RTT, `stm32f1xx-hal`|**3C (6,0)**|**3B\* (4,5)**|Comandos e projeto base no guia|
-|**02** 🕹️|Entradas \& FSM|Botões `sw\\\_up`/`sw\\\_down` (PB12/PB13)|`enum`, `match`, `if let`, *Debounce* por software|**3C (6,0)**|**3B\* (4,5)**|Sintaxes de `enum`/`match` nas notas|
-|**03** ⏱️|Temporização \& Módulos|Timers SysTick e TIM2 (16 bits)|Sistema de módulos (`mod`, `pub`, `use`), `struct`, `impl`|**3B (4,5)**|**2B\* (3,0)**|Estrutura de arquivos e escopos|
-|**04** 📟|Saída Paralela \& LCD|Display LCD 16x2, AFIO (JTAG)|Cargo Workspaces, `lcd-redpill-unifei`, `disable\\\_jtag`|**3C (6,0)**|**3B\* (4,5)**|Trecho de AFIO e inicialização pronta|
-|**05** 🎛️|ADC \& Formatação|Potenciômetro em PB1 (ADC1\_IN9)|`heapless::String`, `write!`, *Generics*, *Traits*, *Lifetimes*|**4B (6,0)**|**3B\* (4,5)**|Exemplos de `heapless` e *traits* nas notas|
-|**06** 🔊|PWM \& Tipagem Física|Buzzer piezoelétrico em PB0 (TIM3\_CH3)|*Closures*, *Extension Traits*, `fugit` (`1.kHz()`, `Hz()`)|**3C (6,0)**|**3B\* (4,5)**|Fórmula pronta e sintaxe de *closures*|
-|**07** 📻|USART \& E/S Assíncrona|Interface Serial (PA9/TX1, PA10/RX1)|`serial.split()`, `Result<T, E>`, `nb::Error::WouldBlock`|**4B (6,0)**|**3B\* (4,5)**|Modelo de `match` com `WouldBlock`|
-|**08** ⚡|Concorrência Reativa|Integração Completa TOUCAN|*Framework* RTIC (`#\\\[app]`), `Shared`, `Local`, `.lock()` ICPP|**4B (6,0)**|**3B\* (4,5)**|Esqueleto de RTIC e seções críticas|
-
-*\* Nota: A auditoria teórica comprova que as "Notas da Linguagem" reduziram a complexidade de 17 dos 30 objetivos (56,7%), contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.*
+Um dos artefatos técnicos de software mantidos neste repositório é a library crate `lcd-redpill-unifei`, publicada no Crates.io.
 
 
 
-## Como Compilar e Executar os Laboratórios
+🦀 Origem e Papel Pedagógico: Esta crate é um port em Rust desenvolvido pelo mestrando Camilo Carneiro Silva, fruto da reescrita e modernização do driver original em C criado pelo Prof. Dr. Rodrigo Maximiano Antunes de Almeida para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
 
-### 
+📦 Arquitetura: A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as traits genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
 
-### Pré-requisitos de Hardware
+🔄 Uso nos Laboratórios:
 
-* 1x Placa de Desenvolvimento **Blue Pill** (STM32F103C8T6).
-* 1x Shield / Placa de Expansão **TOUCAN** (Red Pill).
-* 1x Sonda de Depuração Hardware **ST-Link V2** (conexão via interface SWD: GND, 3V3, SWDIO/PA13, SWCLK/PA14).
+No Lab 04 (Parte 2), a biblioteca é integrada via Cargo Workspace local (`path = "../lcd-redpill-unifei"`).
 
-### 
-
-### 🛠️ Configuração da Toolchain Rust
+Do Lab 05 ao Lab 08, ela passa a ser importada diretamente do repositório oficial de pacotes (`lcd-redpill-unifei = "0.1.0"` / `v0.2.0`).
 
 
 
-Instale o *target* de compilação cruzada para a arquitetura ARM Cortex-M3 e a suíte de gravação `probe-rs`:
+\## 📊 Matriz Didática dos 8 Laboratórios e Auditoria da TRB
+
+
+
+A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os componentes da Plataforma TOUCAN, o avanço nas abstrações de Rust e a auditoria teórica do efeito atenuante das "Notas da Linguagem".
+
+
+
+| Lab | Tema Principal            | Periféricos TOUCAN                     | Constructos \& Crates Rust                                    | Pico Original | Pico Atenuado (\*) | Recurso Atenuante                         |
+
+| :-: | ------------------------- | -------------------------------------- | ------------------------------------------------------------ | :-----------: | :---------------: | ----------------------------------------- |
+
+| 01  | 🦀 Setup \& Saída Digital  | LED Onboard (PC13) e LED D1 (PA0)      | `#!\[no\_std]`, `entry`, RTT, `stm32f1xx-hal`                  |   3C (6,0)    |     3B\* (4,5)     | Comandos e projeto base no guia           |
+
+| 02  | 🕹️ Entradas \& FSM        | Botões `sw\_up` / `sw\_down` (PB12/PB13) | `enum`, `match`, `if let`, Debounce por software             |   3C (6,0)    |     3B\* (4,5)     | Sintaxes de `enum` / `match` nas notas    |
+
+| 03  | ⏱️ Temporização \& Módulos | Timers SysTick e TIM2 (16 bits)        | Sistema de módulos (`mod`, `pub`, `use`), `struct`, `impl`   |   3B (4,5)    |     2B\* (3,0)     | Estrutura de arquivos e escopos           |
+
+| 04  | 📟 Saída Paralela \& LCD   | Display LCD 16x2, AFIO (JTAG)          | Cargo Workspaces, `lcd-redpill-unifei`, `disable\_jtag`       |   3C (6,0)    |     3B\* (4,5)     | Trecho de AFIO e inicialização pronta     |
+
+| 05  | 🎛️ ADC \& Formatação      | Potenciômetro em PB1 (ADC1\_IN9)        | `heapless::String`, `write!`, Generics, Traits, Lifetimes    |   4B (6,0)    |     3B\* (4,5)     | Exemplos de `heapless` e traits nas notas |
+
+| 06  | 🔊 PWM \& Tipagem Física   | Buzzer piezoelétrico em PB0 (TIM3\_CH3) | Closures, Extension Traits, `fugit` (`1.kHz()`, `Hz()`)      |   3C (6,0)    |     3B\* (4,5)     | Fórmula pronta e sintaxe de closures      |
+
+| 07  | 📻 USART \& E/S Assíncrona | Interface Serial (PA9/TX1, PA10/RX1)   | `serial.split()`, `Result<T, E>`, `nb::Error::WouldBlock`    |   4B (6,0)    |     3B\* (4,5)     | Modelo de `match` com `WouldBlock`        |
+
+| 08  | ⚡ Concorrência Reativa    | Integração Completa TOUCAN             | Framework RTIC (`#\[app]`), `Shared`, `Local`, `.lock()` ICPP |   4B (6,0)    |     3B\* (4,5)     | Esqueleto de RTIC e seções críticas       |
+
+
+
+\*\*Nota:\*\* A auditoria teórica indica que as "Notas da Linguagem" reduziram a complexidade de \*\*17 dos 30 objetivos (56,7%)\*\*, contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.
+
+
+
+\## Como Compilar e Executar os Laboratórios
+
+
+
+Pré-requisitos de Hardware
+
+1x Placa de Desenvolvimento Blue Pill (STM32F103C8T6).
+
+1x Shield / Placa de Expansão TOUCAN (Red Pill).
+
+1x Sonda de Depuração Hardware ST-Link V2 (conexão via interface SWD: GND, 3V3, SWDIO/PA13, SWCLK/PA14).
+
+
+
+\## 🛠️ Configuração da Toolchain Rust
+
+
+
+Instale o target de compilação cruzada para a arquitetura ARM Cortex-M3 e a suíte de gravação `probe-rs`:
 
 
 
 ```bash
-# Adicionar o target bare-metal ARM Cortex-M3
+
+\# Adicionar o target bare-metal ARM Cortex-M3
+
 rustup target add thumbv7m-none-eabi
 
 
-# Instalar a suíte probe-rs (cargo-embed e cargo-flash)
+
+\# Instalar a suíte probe-rs (cargo-embed e cargo-flash)
+
 cargo install probe-rs-tools --locked
+
 ```
 
-### 
 
-### Executando um Laboratório (Exemplo: Lab 01)
+
+Executando um Laboratório (Exemplo: Lab 01)
 
 
 
@@ -162,51 +217,70 @@ Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` par
 
 
 ```bash
+
 cd laboratorios/lab01\\\_hello\\\_world
 
-# Conectar a placa via ST-Link V2 e executar
+
+
+\# Conectar a placa via ST-Link V2 e executar
+
 cargo embed --release
+
 ```
 
 
 
-## 📈 Principais Achados do Estudo Piloto (N = 14)
+\## 📈 Principais Achados do Estudo Piloto (N = 14)
 
 
 
 O método instrucional foi avaliado em um estudo piloto com 14 graduandos de Engenharia da Computação e Engenharia de Controle e Automação da UNIFEI:
 
-* 🎓 **Aprovação do Suporte:** **90% dos participantes** aprovaram as "Notas da Linguagem" (60% consideraram *Essenciais* para a resolução e 30% consideraram *Úteis* para sanar dúvidas).
-* 📋 **Clareza dos Roteiros:** A clareza média percebida manteve-se **sempre acima do limiar neutro (3,0 = Indiferente)** em todos os laboratórios (variando de 4,37 no Lab 1 a 3,19 no Lab 5 na escala Likert de 1 a 5).
-* 🔍 **Divergência Teoria vs. Prática:** A dificuldade percebida cresceu do Lab 1 (2,46) ao Lab 5 (4,00). O estudo revelou que o atrito empírico decorreu da condensação temporal do piloto (3 dias), de lacunas prévias em eletrônica digital e da densidade de abstrações da linguagem Rust (`heapless`, *Generics*, *Traits* e *Lifetimes*), fornecendo insumos para diretrizes de calibração em turmas futuras.
+🎓 Aprovação do Suporte: 90% dos participantes aprovaram as "Notas da Linguagem" (60% consideraram Essenciais para a resolução e 30% consideraram Úteis para sanar dúvidas).
+
+📋 Clareza dos Roteiros: A clareza média percebida manteve-se sempre acima do limiar neutro (3,0 = Indiferente) em todos os laboratórios (variando de 4,37 no Lab 1 a 3,19 no Lab 5 na escala Likert de 1 a 5).
+
+🔍 Divergência Teoria vs. Prática: A dificuldade percebida cresceu do Lab 1 (2,46) ao Lab 5 (4,00). O estudo revelou que o atrito empírico decorreu da condensação temporal do piloto (3 dias), de lacunas prévias em eletrônica digital e da densidade de abstrações da linguagem Rust (`heapless`, Generics, Traits e Lifetimes), fornecendo insumos para diretrizes de calibração em turmas futuras.
+
+&#x20;
+
+\## 📜 Citação Acadêmica
 
 
 
-## 📜 Citação Acadêmica
-
-
-
-Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis para sua pesquisa ou disciplina, por favor cite o trabalho:
+Se este material, os roteiros ou a crate `lcd-redpill-unifei` forem úteis para sua pesquisa ou disciplina, por favor cite o trabalho:
 
 
 
 ```bibtex
+
 @mastersthesis{silva2026dimensionamento,
-  author       = {Camilo Carneiro Silva},
-  title        = {Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado},
-  school       = {Universidade Federal de Itajubá (UNIFEI)},
-  year         = {2026},
-  type         = {Dissertação (Mestrado em Ciência da Computação)},
-  address      = {Itajubá, MG, Brasil},
-  advisor      = {Rodrigo Maximiano Antunes de Almeida}
+
+&#x20; author       = {Camilo Carneiro Silva},
+
+&#x20; title        = {Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado},
+
+&#x20; school       = {Universidade Federal de Itajubá (UNIFEI)},
+
+&#x20; year         = {2026},
+
+&#x20; type         = {Dissertação (Mestrado em Ciência da Computação)},
+
+&#x20; address      = {Itajubá, MG, Brasil},
+
+&#x20; advisor      = {Rodrigo Maximiano Antunes de Almeida}
+
 }
+
 ```
 
 
 
-## 👨‍💻 Autor e Orientador
+\## 👨‍💻 Autor e Orientador
 
-* 👨‍💻 **Autor:** Camilo Carneiro Silva ([`@kmi70krneir0`](https://github.com/kmi70krneir0)) — *Mestrando em Ciência da Computação (UNIFEI)*
-* 🎓 **Orientador:** Prof. Dr. Rodrigo Maximiano Antunes de Almeida — *Universidade Federal de Itajubá (UNIFEI)*
-* 🏛️ **Instituição:** Universidade Federal de Itajubá — UNIFEI | Instituto de Matemática e Computação (IMC)
+👨‍💻 Autor: Camilo Carneiro Silva (`@kmi70krneir0`) — Mestrando em Ciência da Computação (UNIFEI)
+
+🎓 Orientador: Prof. Dr. Rodrigo Maximiano Antunes de Almeida — Universidade Federal de Itajubá (UNIFEI)
+
+🏛️ Instituição: Universidade Federal de Itajubá — UNIFEI | Instituto de Matemática e Computação (IMC)
 
