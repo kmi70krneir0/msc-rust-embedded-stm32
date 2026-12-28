@@ -107,8 +107,6 @@ Um dos artefatos técnicos de software mantidos neste repositório é a bibliote
 
 A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os componentes da **Plataforma TOUCAN**, o avanço nas abstrações de **Rust**, e a auditoria teórica do efeito atenuante das **"Notas da Linguagem"**:
 
-
-
 |Lab|Tema Principal|Periféricos TOUCAN|Constructos \& Crates Rust|Pico Original|Pico Atenuado (\*)|Recurso Atenuante|
 |:-:|-|-|-|:-:|:-:|-|
 |**01** 🦀|Setup \& Saída Digital|LED Onboard (PC13) e LED D1 (PA0)|`#!\\\[no\\\_std]`, `entry`, RTT, `stm32f1xx-hal`|**3C (6,0)**|**3B\* (4,5)**|Comandos e projeto base no guia|
