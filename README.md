@@ -17,17 +17,13 @@
 </p>
 
 
-
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
-
 
 
 ## Visão Geral e Objeto de Pesquisa
 
 
-
 O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
-
 
 
 ### 🔬 O Objeto Científico
@@ -55,7 +51,6 @@ A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — e
 
 
 ## 📂 Estrutura do Repositório
-
 
 
 ```text
@@ -89,8 +84,7 @@ msc-rust-embedded-stm32/
 ## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
 
 
-
-Um dos artefatos técnicos de software mantidos neste repositório é a library cra [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
+Um dos artefatos técnicos de software mantidos neste repositório é a library crate [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
 * 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Dr. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
 * 📦 **Arquitetura:** A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as *traits* genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
@@ -98,7 +92,6 @@ Um dos artefatos técnicos de software mantidos neste repositório é a library 
 
   * No **Lab 04 (Parte 2)**, a biblioteca é integrada via *Cargo Workspace* local (`path = "../lcd-redpill-unifei"`).
   * Do **Lab 05 ao Lab 08**, ela passa a ser importada diretamente do repositório oficial de pacotes (`lcd-redpill-unifei = "0.1.0"` / `v0.2.0`).
-
 
 
 ## 📊 Matriz Didática dos 8 Laboratórios e Auditoria da TRB
@@ -159,15 +152,12 @@ Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` par
 ```bash
 cd laboratorios/lab01_hello_world
 
-# Conectar a placa via ST-Link V2 e executar
+# Conecte a placa via ST-Link V2 e rode
 cargo embed --release
 ```
 
 
-
 ## 📈 Principais Achados do Estudo Piloto (N = 14)
-
-
 
 O método instrucional foi avaliado em um estudo piloto com 14 graduandos de Engenharia da Computação e Engenharia de Controle e Automação da UNIFEI:
 
@@ -176,13 +166,10 @@ O método instrucional foi avaliado em um estudo piloto com 14 graduandos de Eng
 * 🔍 **Divergência Teoria vs. Prática:** A dificuldade percebida cresceu do Lab 1 (2,46) ao Lab 5 (4,00). O estudo revelou que o atrito empírico decorreu da condensação temporal do piloto (3 dias), de lacunas prévias em eletrônica digital e da densidade de abstrações da linguagem Rust (`heapless`, *Generics*, *Traits* e *Lifetimes*), fornecendo insumos para diretrizes de calibração em turmas futuras.
 
 
-
 ## 📜 Citação Acadêmica
 
 
-
 Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis para sua pesquisa ou disciplina, por favor cite o trabalho:
-
 
 
 ```bibtex
@@ -196,7 +183,6 @@ Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis par
   advisor      = {Rodrigo Maximiano Antunes de Almeida}
 }
 ```
-
 
 
 ## 👨‍💻 Autor e Orientador
