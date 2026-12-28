@@ -90,7 +90,7 @@ msc-rust-embedded-stm32/
 
 
 
-Um dos artefatos técnicos de software mantidos neste repositório é a biblioteca [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
+Um dos artefatos técnicos de software mantidos neste repositório é a \_library crate\_ [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
 * 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Dr. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
 * 📦 **Arquitetura:** A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as *traits* genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
