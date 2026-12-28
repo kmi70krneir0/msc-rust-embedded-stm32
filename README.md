@@ -142,26 +142,22 @@ Instale o *target* de compilação cruzada para a arquitetura ARM Cortex-M3 e a 
 
 
 ```bash
-# Adicionar o target bare-metal ARM Cortex-M3
+# Adiciona o target bare-metal ARM Cortex-M3
 rustup target add thumbv7m-none-eabi
 
 
-# Instalar a suíte probe-rs (cargo-embed e cargo-flash)
+# Instala a suíte probe-rs (cargo-embed e cargo-flash)
 cargo install probe-rs-tools --locked
 ```
 
-### 
-
 ### Executando um Laboratório (Exemplo: Lab 01)
-
 
 
 Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` para compilar, gravar a Flash e abrir a sessão RTT interativa:
 
 
-
 ```bash
-cd laboratorios/lab01\\\_hello\\\_world
+cd laboratorios/lab01\_hello\_world
 
 # Conectar a placa via ST-Link V2 e executar
 cargo embed --release
