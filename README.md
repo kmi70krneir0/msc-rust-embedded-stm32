@@ -4,55 +4,27 @@
 
 <p align="center">
 
+&#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
 
+&#x20; <a href="https://developer.arm.com/"><img alt="ARM Cortex-M3" src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg"></a>
 
-&#x20; <a href="https://www.rust-lang.org/" target="\_blank">
+&#x20; <a href="https://www.st.com/"><img alt="STM32F103C8 + TOUCAN" src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg"></a>
 
-&#x20;   <img src="https://img.shields.io/badge/language-Rust-orange.svg" alt="Rust">
+&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
 
-&#x20; </a>
-
-
-
-&#x20; <a href="https://developer.arm.com/" target="\_blank">
-
-&#x20;   <img src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg" alt="ARM Cortex-M3">
-
-&#x20; </a>
-
-
-
-&#x20; <a href="https://www.st.com/" target="\_blank">
-
-&#x20;   <img src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg" alt="STM32F103C8 + TOUCAN">
-
-&#x20; </a>
-
-
-
-&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei" target="\_blank">
-
-&#x20;   <img src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg" alt="Crates.io">
-
-&#x20; </a>
-
-
-
-&#x20; <a href="https://unifei.edu.br/" target="\_blank">
-
-&#x20;   <img src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg" alt="UNIFEI PPG-CTC">
-
-&#x20; </a>
-
-
+&#x20; <a href="https://unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
 
 </p>
 
 
 
+\---
+
+
+
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
 
-
+<a href="https://www.rust-lang.org/">TESTE: ABRIR SITE DO RUST</a>
 
 \---
 
