@@ -4,7 +4,7 @@
 
 <p align="center">
 
-&#x20; <a href="https://www.rust-lang.org/" target="blank"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
+&#x20; <a href="https://www.rust-lang.org/" target="\_blank" rel="noopener noreferrer"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
 
 &#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
 
