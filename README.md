@@ -18,17 +18,21 @@
 
 
 
-\---
-
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
 
-\---
+
 
 ## Visão Geral e Objeto de Pesquisa
 
+
+
 O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
 
+
+
 ### 🔬 O Objeto Científico
+
+
 
 A contribuição central deste trabalho consiste em **propor, aplicar e auditar uma metodologia de engenharia instrucional** desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da **Taxonomia Revisada de Bloom (TRB)** (Anderson et al., 2001).
 
@@ -38,15 +42,21 @@ O método associa:
 2. **Uma Heurística Multiplicativa de Pontuação:** Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$.
 3. **As "Notas da Linguagem":** Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
 
+### 
+
 ### O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
+
+
 
 Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem **Rust**.
 
 A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de *ownership*, *borrowing*, *lifetimes*, *traits*, *generics* e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust *bare-metal*, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
 
-\---
+
 
 ## 📂 Estrutura do Repositório
+
+
 
 ```text
 msc-rust-embedded-stm32/
@@ -74,11 +84,11 @@ msc-rust-embedded-stm32/
 ├── Embed.toml                  # Configuração de gravação e RTT via cargo-embed
 ├── memory.x                    # Script de alocação de memória (Flash 64K, RAM 20K)
 └── README.md                   # Documentação principal do repositório
-```
 
-\---
 
 ## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
+
+
 
 Um dos artefatos técnicos de software mantidos neste repositório é a biblioteca [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
@@ -89,11 +99,15 @@ Um dos artefatos técnicos de software mantidos neste repositório é a bibliote
   * No **Lab 04 (Parte 2)**, a biblioteca é integrada via *Cargo Workspace* local (`path = "../lcd-redpill-unifei"`).
   * Do **Lab 05 ao Lab 08**, ela passa a ser importada diretamente do repositório oficial de pacotes (`lcd-redpill-unifei = "0.1.0"` / `v0.2.0`).
 
-\---
+
 
 ## 📊 Matriz Didática dos 8 Laboratórios e Auditoria da TRB
 
+
+
 A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os componentes da **Plataforma TOUCAN**, o avanço nas abstrações de **Rust**, e a auditoria teórica do efeito atenuante das **"Notas da Linguagem"**:
+
+
 
 |Lab|Tema Principal|Periféricos TOUCAN|Constructos \& Crates Rust|Pico Original|Pico Atenuado (\*)|Recurso Atenuante|
 |:-:|-|-|-|:-:|:-:|-|
@@ -108,31 +122,46 @@ A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os com
 
 *\* Nota: A auditoria teórica comprova que as "Notas da Linguagem" reduziram a complexidade de 17 dos 30 objetivos (56,7%), contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.*
 
-\---
 
-## ⚡ Como Compilar e Executar os Laboratórios
 
-### 🔧 Pré-requisitos de Hardware
+## Como Compilar e Executar os Laboratórios
+
+### 
+
+### Pré-requisitos de Hardware
 
 * 1x Placa de Desenvolvimento **Blue Pill** (STM32F103C8T6).
 * 1x Shield / Placa de Expansão **TOUCAN** (Red Pill).
 * 1x Sonda de Depuração Hardware **ST-Link V2** (conexão via interface SWD: GND, 3V3, SWDIO/PA13, SWCLK/PA14).
 
+### 
+
 ### 🛠️ Configuração da Toolchain Rust
 
+
+
 Instale o *target* de compilação cruzada para a arquitetura ARM Cortex-M3 e a suíte de gravação `probe-rs`:
+
+
 
 ```bash
 # Adicionar o target bare-metal ARM Cortex-M3
 rustup target add thumbv7m-none-eabi
 
+
 # Instalar a suíte probe-rs (cargo-embed e cargo-flash)
 cargo install probe-rs-tools --locked
 ```
 
+### 
+
 ### Executando um Laboratório (Exemplo: Lab 01)
 
+
+
 Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` para compilar, gravar a Flash e abrir a sessão RTT interativa:
+
+
 
 ```bash
 cd laboratorios/lab01\\\_hello\\\_world
@@ -141,9 +170,11 @@ cd laboratorios/lab01\\\_hello\\\_world
 cargo embed --release
 ```
 
-\---
+
 
 ## 📈 Principais Achados do Estudo Piloto (N = 14)
+
+
 
 O método instrucional foi avaliado em um estudo piloto com 14 graduandos de Engenharia da Computação e Engenharia de Controle e Automação da UNIFEI:
 
@@ -151,11 +182,15 @@ O método instrucional foi avaliado em um estudo piloto com 14 graduandos de Eng
 * 📋 **Clareza dos Roteiros:** A clareza média percebida manteve-se **sempre acima do limiar neutro (3,0 = Indiferente)** em todos os laboratórios (variando de 4,37 no Lab 1 a 3,19 no Lab 5 na escala Likert de 1 a 5).
 * 🔍 **Divergência Teoria vs. Prática:** A dificuldade percebida cresceu do Lab 1 (2,46) ao Lab 5 (4,00). O estudo revelou que o atrito empírico decorreu da condensação temporal do piloto (3 dias), de lacunas prévias em eletrônica digital e da densidade de abstrações da linguagem Rust (`heapless`, *Generics*, *Traits* e *Lifetimes*), fornecendo insumos para diretrizes de calibração em turmas futuras.
 
-\---
+
 
 ## 📜 Citação Acadêmica
 
+
+
 Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis para sua pesquisa ou disciplina, por favor cite o trabalho:
+
+
 
 ```bibtex
 @mastersthesis{silva2026dimensionamento,
@@ -169,7 +204,7 @@ Se este material, os roteiros ou a *crate* `lcd-redpill-unifei` forem úteis par
 }
 ```
 
-\---
+
 
 ## 👨‍💻 Autor e Orientador
 
