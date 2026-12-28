@@ -4,9 +4,9 @@
   <h1>
     Dimensionamento da Complexidade Cognitiva por meio das Notas da Linguagem
   </h1>
-  <h3>
+  <h2>
     Desenvolvimento e Avaliação de um Curso de Rust Embarcado
-  </h3>
+  </h2>
   <p>
     Universidade Federal de Itajubá (UNIFEI)
   </p>
