@@ -1,0 +1,9 @@
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\critical_section-26747950a8eefa99.d: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\libcritical_section-26747950a8eefa99.rlib: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\libcritical_section-26747950a8eefa99.rmeta: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md
+
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\lib.rs:
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\mutex.rs:
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\critical-section-1.2.0\src\../README.md:

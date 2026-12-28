@@ -1,0 +1,9 @@
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\semver-3bc14184a6d9c8fa.d: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version_req.rs
+
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\libsemver-3bc14184a6d9c8fa.rlib: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version_req.rs
+
+C:\Users\Camilo CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\deps\libsemver-3bc14184a6d9c8fa.rmeta: C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\lib.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version.rs C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version_req.rs
+
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\lib.rs:
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version.rs:
+C:\Users\Camilo\ CarneiroSilva\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\semver-0.9.0\src\version_req.rs:
