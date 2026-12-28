@@ -22,15 +22,15 @@
 
 </p>
 
-<p style="text-align: justify;">
+
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
-<p style="text-align: justify;">
+
 
 ## Visão Geral e Objeto de Pesquisa
 
-<p style="text-align: justify;">
+
 O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
-</p>
+
 
 ### 🔬 O Objeto Científico
 
