@@ -2,27 +2,57 @@
 
 
 
-<a href="https://www.rust-lang.org/">
+<p align="center">
 
-&#x20; <img src="https://img.shields.io/badge/language-Rust-orange.svg" alt="Rust">
+&#x20; <a href="https://www.rust-lang.org/">
 
-</a>
+&#x20;   <img src="https://img.shields.io/badge/language-Rust-orange.svg" alt="Rust">
 
-\[!\[Rust](https://img.shields.io/badge/language-Rust-orange.svg)](https://www.rust-lang.org/)
+&#x20; </a>
 
-!\[Target](https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg)
 
-!\[Hardware](https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg)
 
-!\[Crates.io](https://img.shields.io/crates/v/lcd-redpill-unifei.svg)
+&#x20; <a href="https://developer.arm.com/">
 
-!\[Institution](https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg)
+&#x20;   <img src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg" alt="ARM Cortex-M3">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://www.st.com/">
+
+&#x20;   <img src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg" alt="STM32F103C8 + TOUCAN">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei">
+
+&#x20;   <img src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg" alt="Crates.io">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://unifei.edu.br/">
+
+&#x20;   <img src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg" alt="UNIFEI PPG-CTC">
+
+&#x20; </a>
+
+</p>
 
 
 
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
 
+
+
 \---
+
+
 
 ## Visão Geral e Objeto de Pesquisa
 
