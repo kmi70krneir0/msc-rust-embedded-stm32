@@ -15,7 +15,7 @@ use stm32f1xx_hal::{
     hal::delay::DelayNs
 };
 
-use lcd_redpill_unifei::Lcd;
+use lcd_toucan_unifei::Lcd;
 
 // Para escrita de strings formatadas na interface serial: write!, writeln!
 use core::fmt::Write;

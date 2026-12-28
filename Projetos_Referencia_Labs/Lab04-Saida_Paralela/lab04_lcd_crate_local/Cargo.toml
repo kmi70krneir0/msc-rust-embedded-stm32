@@ -1,6 +1,6 @@
 [workspace]
 members = [
-    "lcd_redpill_unifei",
+    "lcd-toucan-unifei",
     "app",
 ]
 resolver = "2"

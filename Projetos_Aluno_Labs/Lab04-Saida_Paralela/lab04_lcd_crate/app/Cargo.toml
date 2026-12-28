@@ -19,7 +19,7 @@ categories = ["embedded", "no-std"]
 
 # ========================== Dependências =========================================================
 [dependencies]
-lcd-redpill-unifei = { path = "../lcd-redpill-unifei" }
+lcd-toucan-unifei = { path = "../lcd-toucan-unifei" }
 
 # Crate com suporte a Cortex-M (periféricos, registradores, interrupções...)
 cortex-m = "0.7.7"

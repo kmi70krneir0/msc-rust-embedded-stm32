@@ -20,7 +20,7 @@ use stm32f1xx_hal::{
 use stm32f1xx_hal::timer::PwmHz;
 use heapless::String;
 use core::fmt::Write;
-use lcd_redpill_unifei::Lcd;
+use lcd_toucan_unifei::Lcd;
 use stm32f1xx_hal::timer::CounterHz;
 use embedded_hal::delay::DelayNs;
 

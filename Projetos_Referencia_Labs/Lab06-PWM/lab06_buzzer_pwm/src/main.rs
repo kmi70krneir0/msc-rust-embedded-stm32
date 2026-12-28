@@ -15,7 +15,7 @@ use stm32f1xx_hal::{
 
 use embedded_hal::delay::DelayNs;
 
-use lcd_redpill_unifei::Lcd;
+use lcd_toucan_unifei::Lcd;
 use stm32f1xx_hal::timer::Tim3NoRemap;
 use systick_timer::SysTickTimer;
 

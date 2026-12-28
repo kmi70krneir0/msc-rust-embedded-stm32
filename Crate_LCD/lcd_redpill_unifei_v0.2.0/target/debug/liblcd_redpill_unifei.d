@@ -1,1 +1,0 @@
-C:\Users\Camilo\ CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\debug\liblcd_redpill_unifei.rlib: C:\Users\Camilo\ CarneiroSilva\Documents\GitHub\msc-rust-embedded-stm32\Crate_LCD\lcd_redpill_unifei_v0.2.0\target\package\lcd_redpill_unifei-0.2.0\src\lib.rs

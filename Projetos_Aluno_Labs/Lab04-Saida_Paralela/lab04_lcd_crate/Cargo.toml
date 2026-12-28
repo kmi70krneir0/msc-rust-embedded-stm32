@@ -1,6 +1,6 @@
 [workspace]
 members = [
-    "lab04_lcd_crate",
+    "lcd-toucan-unifei",
     "app",
 ]
 resolver = "2"
