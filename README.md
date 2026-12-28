@@ -4,21 +4,57 @@
 
 <p align="center">
 
-&#x20; <a href="https://www.rust-lang.org/"><img alt="Rust" src="https://img.shields.io/badge/language-Rust-orange.svg"></a>
 
-&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg"></a>
 
-&#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html"><img alt="STM32F103C8" src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg"></a>
+&#x20; <a href="https://www.rust-lang.org/">
 
-&#x20; <a href="https://www.st.com/"><img alt="STM32F103C8 + TOUCAN" src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg"></a>
+&#x20;   <img src="https://img.shields.io/badge/language-Rust-orange.svg" alt="Rust">
 
-&#x20; 
+&#x20; </a>
 
-&#x20; <a href="https://unifei.edu.br/"><img alt="UNIFEI" src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg"></a>
+
+
+&#x20; <a href="https://doc.rust-lang.org/rustc/platform-support/thumbv7m-none-eabi.html">
+
+&#x20;   <img src="https://img.shields.io/badge/target-thumbv7m--none--eabi-blue.svg" alt="thumbv7m-none-eabi">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html">
+
+&#x20;   <img src="https://img.shields.io/badge/MCU-STM32F103C8-brightgreen.svg" alt="STM32F103C8">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010">
+
+&#x20;   <img src="https://img.shields.io/badge/platform-TOUCAN-green.svg" alt="Plataforma TOUCAN">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei">
+
+&#x20;   <img src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg" alt="Crates.io">
+
+&#x20; </a>
+
+
+
+&#x20; <a href="https://ppg-ctc.unifei.edu.br/">
+
+&#x20;   <img src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg" alt="UNIFEI PPG-CTC">
+
+&#x20; </a>
+
+
 
 </p>
-
-
 
 \---
 
