@@ -1,16 +1,24 @@
 # 🦀 Dimensionamento de Complexidade Cognitiva com a Taxonomia de Bloom: Desenvolvimento e Avaliação de um Curso de Rust Embarcado
 
+
+
 !\[Rust](https://img.shields.io/badge/language-Rust-orange.svg)
+
 !\[Target](https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg)
+
 !\[Hardware](https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg)
+
 !\[Crates.io](https://img.shields.io/crates/v/lcd-redpill-unifei.svg)
+
 !\[Institution](https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg)
+
+
 
 Este repositório contém todo o material técnico, pedagógico e experimental desenvolvido por Camilo Carneiro Silva para a pesquisa de Mestrado Acadêmico do **Programa de Pós-Graduação em Ciência e Tecnologia da Computação (PPG-CTC)** da **Universidade Federal de Itajubá (UNIFEI)**.
 
 \---
 
-## 🎯 Visão Geral e Objeto de Pesquisa
+## Visão Geral e Objeto de Pesquisa
 
 O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o desafio de calibrar o nível de exigência dos roteiros instrucionais de modo a evitar **saltos cognitivos bruscos**. A sobrecarga simultânea de sintaxe, ferramentas e abstrações em roteiros práticos tende a gerar frustração, bloqueios e elevado atrito no aprendizado.
 
@@ -24,9 +32,9 @@ O método associa:
 2. **Uma Heurística Multiplicativa de Pontuação:** Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$.
 3. **As "Notas da Linguagem":** Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
 
-### 🚀 O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
+### O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
 
-Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\[no\_std]`) na linguagem **Rust**.
+Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem **Rust**.
 
 A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — exigindo o domínio de *ownership*, *borrowing*, *lifetimes*, *traits*, *generics* e abstrações de hardware em tempo de compilação (PAC/HAL). A premissa instrucional é que, se o método for capaz de conter e suavizar a curva de complexidade em um ambiente reconhecidamente denso como o Rust *bare-metal*, fica demonstrada a sua eficácia e generalizabilidade para disciplinas práticas de engenharia.
 
@@ -38,25 +46,25 @@ A linguagem Rust foi adotada intencionalmente pela sua semântica rigorosa — e
 msc-rust-embedded-stm32/
 ├── .cargo/                     # Configurações globais do Cargo (runner probe-rs)
 ├── doc/                        # Dissertação completa e artigo publicado
-│   ├── Dissertacao\_Mestrado\_UNIFEI.pdf
+│   ├── Dissertacao\\\_Mestrado\\\_UNIFEI.pdf
 │   └── artigo-ensino-rust-embarcados.pdf
 ├── guias/                      # Guias práticos dos 8 laboratórios e Guia Rápido
-│   ├── Guia\_Rust.pdf           # Guia Rápido de Rust para suporte sintático
+│   ├── Guia\\\_Rust.pdf           # Guia Rápido de Rust para suporte sintático
 │   └── Lab01.pdf ... Lab08.pdf # Roteiros instrucionais com "Notas da Linguagem"
 ├── laboratorios/               # Projetos Rust das soluções de referência (Workspace)
-│   ├── lab01\_hello\_world/      # Setup, Toolchain, RTT e Blink em PC13/PA0
-│   ├── lab02\_teclado/          # Entradas digitais, Pull-up, Debounce e FSM (enum/match)
-│   ├── lab03\_timer/            # SysTick, TIM2, Delay estático e Modularização (mod/pub)
-│   ├── lab04\_lcd\_crate/        # Barramento paralelo, JTAG/AFIO, Cargo Workspaces e LCD
-│   ├── lab05\_pot\_adc/          # ADC 12-bits, Formatação sem Heap (heapless) e Generics
-│   ├── lab06\_buzzer\_pwm/       # PWM em TIM3, Mapeamento físico, Closures e Fugit
-│   ├── lab07\_serial/           # USART1, Split de periférico e Polling Não-Bloqueante (Result)
-│   └── lab08\_rtic/             # Concorrência reativa, RTIC, Tarefas e Seção Crítica ICPP (.lock())
+│   ├── lab01\\\_hello\\\_world/      # Setup, Toolchain, RTT e Blink em PC13/PA0
+│   ├── lab02\\\_teclado/          # Entradas digitais, Pull-up, Debounce e FSM (enum/match)
+│   ├── lab03\\\_timer/            # SysTick, TIM2, Delay estático e Modularização (mod/pub)
+│   ├── lab04\\\_lcd\\\_crate/        # Barramento paralelo, JTAG/AFIO, Cargo Workspaces e LCD
+│   ├── lab05\\\_pot\\\_adc/          # ADC 12-bits, Formatação sem Heap (heapless) e Generics
+│   ├── lab06\\\_buzzer\\\_pwm/       # PWM em TIM3, Mapeamento físico, Closures e Fugit
+│   ├── lab07\\\_serial/           # USART1, Split de periférico e Polling Não-Bloqueante (Result)
+│   └── lab08\\\_rtic/             # Concorrência reativa, RTIC, Tarefas e Seção Crítica ICPP (.lock())
 ├── crates/                     # Crates desenvolvidas para a pesquisa
 │   └── lcd-redpill-unifei/     # Driver do Display LCD HD44780 em modo 4 bits (embedded-hal)
 ├── pesquisas/                  # Questionários de coleta de dados e respostas anônimas
-│   ├── Formulario\_Pesquisa.pdf # Instrumento de coleta de dados (Anexo A)
-│   └── anotacoes\_campo.txt     # Registros de campo e diário do instrutor
+│   ├── Formulario\\\_Pesquisa.pdf # Instrumento de coleta de dados (Anexo A)
+│   └── anotacoes\\\_campo.txt     # Registros de campo e diário do instrutor
 ├── Embed.toml                  # Configuração de gravação e RTT via cargo-embed
 ├── memory.x                    # Script de alocação de memória (Flash 64K, RAM 20K)
 └── README.md                   # Documentação principal do repositório
@@ -64,7 +72,7 @@ msc-rust-embedded-stm32/
 
 \---
 
-## 🛠️ A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
+## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
 
 Um dos artefatos técnicos de software mantidos neste repositório é a biblioteca [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
@@ -83,14 +91,14 @@ A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os com
 
 |Lab|Tema Principal|Periféricos TOUCAN|Constructos \& Crates Rust|Pico Original|Pico Atenuado (\*)|Recurso Atenuante|
 |:-:|-|-|-|:-:|:-:|-|
-|**01** 🦀|Setup \& Saída Digital|LED Onboard (PC13) e LED D1 (PA0)|`#!\[no\_std]`, `entry`, RTT, `stm32f1xx-hal`|**3C (6,0)**|**3B\* (4,5)**|Comandos e projeto base no guia|
-|**02** 🕹️|Entradas \& FSM|Botões `sw\_up`/`sw\_down` (PB12/PB13)|`enum`, `match`, `if let`, *Debounce* por software|**3C (6,0)**|**3B\* (4,5)**|Sintaxes de `enum`/`match` nas notas|
+|**01** 🦀|Setup \& Saída Digital|LED Onboard (PC13) e LED D1 (PA0)|`#!\\\[no\\\_std]`, `entry`, RTT, `stm32f1xx-hal`|**3C (6,0)**|**3B\* (4,5)**|Comandos e projeto base no guia|
+|**02** 🕹️|Entradas \& FSM|Botões `sw\\\_up`/`sw\\\_down` (PB12/PB13)|`enum`, `match`, `if let`, *Debounce* por software|**3C (6,0)**|**3B\* (4,5)**|Sintaxes de `enum`/`match` nas notas|
 |**03** ⏱️|Temporização \& Módulos|Timers SysTick e TIM2 (16 bits)|Sistema de módulos (`mod`, `pub`, `use`), `struct`, `impl`|**3B (4,5)**|**2B\* (3,0)**|Estrutura de arquivos e escopos|
-|**04** 📟|Saída Paralela \& LCD|Display LCD 16x2, AFIO (JTAG)|Cargo Workspaces, `lcd-redpill-unifei`, `disable\_jtag`|**3C (6,0)**|**3B\* (4,5)**|Trecho de AFIO e inicialização pronta|
+|**04** 📟|Saída Paralela \& LCD|Display LCD 16x2, AFIO (JTAG)|Cargo Workspaces, `lcd-redpill-unifei`, `disable\\\_jtag`|**3C (6,0)**|**3B\* (4,5)**|Trecho de AFIO e inicialização pronta|
 |**05** 🎛️|ADC \& Formatação|Potenciômetro em PB1 (ADC1\_IN9)|`heapless::String`, `write!`, *Generics*, *Traits*, *Lifetimes*|**4B (6,0)**|**3B\* (4,5)**|Exemplos de `heapless` e *traits* nas notas|
 |**06** 🔊|PWM \& Tipagem Física|Buzzer piezoelétrico em PB0 (TIM3\_CH3)|*Closures*, *Extension Traits*, `fugit` (`1.kHz()`, `Hz()`)|**3C (6,0)**|**3B\* (4,5)**|Fórmula pronta e sintaxe de *closures*|
 |**07** 📻|USART \& E/S Assíncrona|Interface Serial (PA9/TX1, PA10/RX1)|`serial.split()`, `Result<T, E>`, `nb::Error::WouldBlock`|**4B (6,0)**|**3B\* (4,5)**|Modelo de `match` com `WouldBlock`|
-|**08** ⚡|Concorrência Reativa|Integração Completa TOUCAN|*Framework* RTIC (`#\[app]`), `Shared`, `Local`, `.lock()` ICPP|**4B (6,0)**|**3B\* (4,5)**|Esqueleto de RTIC e seções críticas|
+|**08** ⚡|Concorrência Reativa|Integração Completa TOUCAN|*Framework* RTIC (`#\\\[app]`), `Shared`, `Local`, `.lock()` ICPP|**4B (6,0)**|**3B\* (4,5)**|Esqueleto de RTIC e seções críticas|
 
 *\* Nota: A auditoria teórica comprova que as "Notas da Linguagem" reduziram a complexidade de 17 dos 30 objetivos (56,7%), contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.*
 
@@ -116,12 +124,12 @@ rustup target add thumbv7m-none-eabi
 cargo install probe-rs-tools --locked
 ```
 
-### 🚀 Executando um Laboratório (Exemplo: Lab 01)
+### Executando um Laboratório (Exemplo: Lab 01)
 
 Navegue até o diretório do laboratório desejado e utilize o `cargo-embed` para compilar, gravar a Flash e abrir a sessão RTT interativa:
 
 ```bash
-cd laboratorios/lab01\_hello\_world
+cd laboratorios/lab01\\\_hello\\\_world
 
 # Conectar a placa via ST-Link V2 e executar
 cargo embed --release
