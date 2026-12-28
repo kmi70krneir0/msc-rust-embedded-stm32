@@ -30,7 +30,7 @@ O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o 
 
 
 
-A contribuição central deste trabalho consiste em **propor, aplicar e auditar uma metodologia de engenharia instrucional** desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais por meio da **Taxonomia Revisada de Bloom (TRB)** (Anderson et al., 2001).
+A contribuição central deste trabalho consiste em propor, aplicar e auditar uma metodologia de engenharia instrucional desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais, incorporando, explícita ou implicitamente, desde a concepção desses materiais, blocos sintáticos integrados, denominados "Notas da Linguagem", "Notas", "Atenção", "Observe" ou qualquer outro farol capaz de direcionar melhor o aluno para as exigências da atividade, por meio da **Taxonomia Revisada de Bloom (TRB)** e de uma **Heurística Multiplicativa de Pontuação**, alinhada à adotada no Projeto Pedagógico de Engenharia Eletrônica da Universidade Federal de Itajubá (UNIFEI) (Anderson et al., 2001).
 
 O método associa:
 
