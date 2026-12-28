@@ -4,7 +4,9 @@
 
 <p align="center">
 
-&#x20; <a href="https://www.rust-lang.org/">
+
+
+&#x20; <a href="https://www.rust-lang.org/" target="\_blank">
 
 &#x20;   <img src="https://img.shields.io/badge/language-Rust-orange.svg" alt="Rust">
 
@@ -12,7 +14,7 @@
 
 
 
-&#x20; <a href="https://developer.arm.com/">
+&#x20; <a href="https://developer.arm.com/" target="\_blank">
 
 &#x20;   <img src="https://img.shields.io/badge/target-ARM%20Cortex--M3-blue.svg" alt="ARM Cortex-M3">
 
@@ -20,7 +22,7 @@
 
 
 
-&#x20; <a href="https://www.st.com/">
+&#x20; <a href="https://www.st.com/" target="\_blank">
 
 &#x20;   <img src="https://img.shields.io/badge/platform-STM32F103C8%20%2B%20TOUCAN-brightgreen.svg" alt="STM32F103C8 + TOUCAN">
 
@@ -28,7 +30,7 @@
 
 
 
-&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei">
+&#x20; <a href="https://crates.io/crates/lcd-redpill-unifei" target="\_blank">
 
 &#x20;   <img src="https://img.shields.io/crates/v/lcd-redpill-unifei.svg" alt="Crates.io">
 
@@ -36,11 +38,13 @@
 
 
 
-&#x20; <a href="https://unifei.edu.br/">
+&#x20; <a href="https://unifei.edu.br/" target="\_blank">
 
 &#x20;   <img src="https://img.shields.io/badge/UNIFEI-PPG--CTC-red.svg" alt="UNIFEI PPG-CTC">
 
 &#x20; </a>
+
+
 
 </p>
 
