@@ -118,7 +118,7 @@ A tabela a seguir apresenta a progressão dos laboratórios, sintetizando os com
 |**07** 📻|USART \& E/S Assíncrona|Interface Serial (PA9/TX1, PA10/RX1)|`serial.split()`, `Result<T, E>`, `nb::Error::WouldBlock`|**4B (6,0)**|**3B\* (4,5)**|Modelo de `match` com `WouldBlock`|
 |**08** ⚡|Concorrência Reativa|Integração Completa TOUCAN|*Framework* RTIC (`#\\\[app]`), `Shared`, `Local`, `.lock()` ICPP|**4B (6,0)**|**3B\* (4,5)**|Esqueleto de RTIC e seções críticas|
 
-*\*\*Nota: A auditoria teórica comprova que as "Notas da Linguagem" reduziram a complexidade de 17 dos 30 objetivos (56,7%), contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.*
+*\*\*Nota:\*\* A auditoria teórica comprova que as "Notas da Linguagem" reduziram a complexidade de 17 dos 30 objetivos (56,7%), contendo o teto de exigência procedimental (3C = 6,0) no patamar aplicado conceitual (3B\* = 4,5) em toda a sequência.*
 
 
 
