@@ -84,13 +84,13 @@ msc-rust-embedded-stm32/
 ├── Embed.toml                  # Configuração de gravação e RTT via cargo-embed
 ├── memory.x                    # Script de alocação de memória (Flash 64K, RAM 20K)
 └── README.md                   # Documentação principal do repositório
-
+```
 
 ## A Crate `lcd-redpill-unifei` (`v0.2.0` / `v0.1.0`)
 
 
 
-Um dos artefatos técnicos de software mantidos neste repositório é a library crate [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
+Um dos artefatos técnicos de software mantidos neste repositório é a library cra [**`lcd-redpill-unifei`**](https://crates.io/crates/lcd-redpill-unifei), publicada no **Crates.io**.
 
 * 🦀 **Origem e Papel Pedagógico:** Esta *crate* é um **port em Rust** desenvolvido por **Camilo Carneiro Silva**, fruto da reescrita e modernização do *driver* original em C criado pelo **Prof. Dr. Rodrigo Maximiano Antunes de Almeida** para o controle do display LCD HD44780 na placa de expansão Red Pill / Shield TOUCAN da UNIFEI.
 * 📦 **Arquitetura:** A biblioteca encapsula o protocolo paralelo em modo de 4 bits sobre as *traits* genéricas da `embedded-hal` (`OutputPin` e `DelayNs`), garantindo abstração de custo zero e eliminando o acesso direto a registradores na aplicação.
