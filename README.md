@@ -14,7 +14,7 @@
 
 &#x20; <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html"><img alt="STM32F103C8" src="https://img.shields.io/badge/target-STM32F103C8-blue.svg"></a>
 
-&#x20; <a href="https://crates.io/crates/lcd-toucan-unifei/0.1.3"><img alt="Crates.io" src="https://img.shields.io/crates/v/lcd-toucan-unifei.svg?color=yellow"></a>
+&#x20; <a href="https://crates.io/crates/lcd-toucan-unifei/0.1.3"><img alt="lcd-toucan-unifei" src="https://img.shields.io/crates/v/lcd-toucan-unifei.svg?color=yellow"></a>
 
 &#x20; <a href="https://www.journaluniversitas.com/index.php/revista/article/view/1010"><img alt="TOUCAN" src="https://img.shields.io/badge/platform-TOUCAN-brightgreen.svg"></a>
 
