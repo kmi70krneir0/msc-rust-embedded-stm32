@@ -1,6 +1,6 @@
 [package]
 name = "lcd-toucan-unifei"
-version = "0.1.0"
+version = "0.1.3"
 authors = ["Camilo Carneiro Silva"]
 edition = "2024"
 description = "Driver para display LCD HD44780 em modo 4 bits para ARM Cortex-M (Ported to Rust by Camilo Carneiro Silva from the original C library developed by Prof. Rodrigo Maximiano Antunes de Almeida (UNIFEI)."

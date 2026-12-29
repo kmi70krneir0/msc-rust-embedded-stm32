@@ -11,7 +11,7 @@
 # ========================== Informações do pacote ================================================
 [package]
 name = "lab07_serial"
-version = "0.1.0"
+version = "0.1.3"
 edition = "2024"
 authors = ["Camilo Carneiro Silva <camilocarneirosilva@edu.br>"]
 description = "Lab Comunicação Serial - USART"
