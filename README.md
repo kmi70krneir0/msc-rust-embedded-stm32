@@ -34,19 +34,17 @@ O planejamento de disciplinas práticas em Engenharia e Computação enfrenta o 
 
 ### 🔬 O Objeto Científico
 
+A contribuição central deste trabalho consiste em propor, aplicar e auditar uma metodologia de engenharia instrucional voltada a dimensionar e a suavizar a complexidade cognitiva de roteiros laboratoriais. O dimensionamento apoia-se na **Taxonomia Revisada de Bloom** (ANDERSON et al., 2001) e em uma **Heurística Multiplicativa de Pontuação** alinhada à adotada no Projeto Pedagógico do Curso de Engenharia Eletrônica da Universidade Federal de Itajubá (ALMEIDA et al., 2021). A suavização é obtida por um conjunto de artefatos incorporados, desde a concepção do material: as **Notas da Linguagem**, apresentadas em quadro próprio, diluídas no corpo do roteiro ou nos comentários do código; os trechos de código resolvidos e comentados, que servem de escada instrucional ao iniciante; e os rótulos de sinalização, como "Atenção" e "Observe", ou qualquer outro farol capaz de direcionar o aluno para as exigências da atividade. 
 
-
-A contribuição central deste trabalho consiste em propor, aplicar e auditar uma metodologia de engenharia instrucional desenvolvida para dimensionar e suavizar a complexidade cognitiva de roteiros laboratoriais, incorporando, desde a concepção desses materiais, blocos sintáticos integrados — as **"Notas da Linguagem", apresentadas em quadro próprio ou diluídas no corpo do roteiro e nos comentários do código, sob rótulos como "Atenção" e "Observe"** — ou qualquer outro farol capaz de direcionar o aluno para as exigências da atividade, por meio da **Taxonomia Revisada de Bloom (TRB)** e de uma **Heurística Multiplicativa de Pontuação**, alinhada à adotada no Projeto Pedagógico de Engenharia Eletrônica da Universidade Federal de Itajubá (UNIFEI) (Anderson et al., 2001).
 O método associa:
 
 1. **A Taxonomia Revisada de Bloom (TRB):** Mapeamento bidimensional dos objetivos de aprendizagem (Dimensão do Processo Cognitivo × Dimensão do Conhecimento).
 2. **Uma Heurística Multiplicativa de Pontuação:** Alinhada ao Projeto Pedagógico de Engenharia Eletrônica da UNIFEI (Almeida et al., 2021), calculando a exigência numérica por meio de $$\\text{Índice} = \\text{Nível Cognitivo} \\times \\text{Fator do Conhecimento}$$.
 3. **As "Notas da Linguagem":** Mecanismo de redução de carga cognitiva baseado em blocos sintáticos de apoio integrados aos roteiros desde a concepção instrucional inicial, desenhados para conter picos procedimentais e de análise em tempo de projeto.
 
-### 
+Esses artefatos não têm densidade fixa: concentram-se nos laboratórios iniciais e rareiam nos finais, à medida que o estudante dispensa o apoio. O que a metodologia propõe, portanto, não é apenas medir a dificuldade de um roteiro, mas intervir sobre ela desde a concepção do material e verificar, em seguida, o efeito dessa intervenção.
 
 ### O Veículo Experimental: Rust Bare-Metal na Plataforma TOUCAN
-
 
 
 Para submeter a abordagem pedagógica a um **teste de estresse máximo e de alta barreira técnica**, escolheu-se a programação de microcontroladores ARM Cortex-M3 (STM32F103C8T6) sem sistema operacional (`#!\\\[no\\\_std]`) na linguagem **Rust**.
